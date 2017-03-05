@@ -7,14 +7,18 @@
 如果沒有 cache/service.ph
 
 `cd bootstrap/
+
 mkdir cache
+
 cd.. 
+
 composer install or sudo composer install
 `
 
 # 還原.env
 `
 cp .env.example .env
+
 php artisan key:generate
 `
 
@@ -24,6 +28,7 @@ php artisan key:generate
 
 `
 php artisan migrate
+
 php artisan db:seed
 `
 
