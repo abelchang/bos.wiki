@@ -1,3 +1,6 @@
+
+http://oomusou.io/laravel/laravel-clone-from-github/
+
 在每個Laravel專案目錄下，都有一個隱藏的.gitignore檔，其內容如下 :
 
 .gitignore
